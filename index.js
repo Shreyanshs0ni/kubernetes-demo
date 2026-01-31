@@ -12,10 +12,10 @@ app.get('/', (req, res) => {
     });
 });
 
-app.get('readyz', (req, res) => res.status(200).send('ready'));
-app.get('healtyz', (req, res) => res.status(200).send('ok'));
+app.get('/readyz', (req, res) => res.status(200).send('ready'));
+app.get('/healthz', (req, res) => res.status(200).send('ok'));
 
 
-app.listen(PORT, () => {
+app.listen(PORT, "0.0.0.0", () => {
     console.log(`Server listening on port ${PORT}`);
-})
+});
