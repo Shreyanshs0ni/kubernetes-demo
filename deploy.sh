@@ -21,6 +21,6 @@ echo "Getting services..."
 kubectl get services
 
 echo "Fetching the main services..."
-kubectl get services $NAME-service
+kubectl get services $NAME
 
 
